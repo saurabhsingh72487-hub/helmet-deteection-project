@@ -16,7 +16,6 @@ Using a custom-trained YOLOv5 model, the system detects objects in images and vi
 The model can be used for image-based detection, video analysis, and real-time webcam inference.
 
 ---
-
 ## ✨ Features
 
 - **Custom Object Detection** – Train YOLOv5 on a custom helmet detection dataset.
